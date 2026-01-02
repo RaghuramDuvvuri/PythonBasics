@@ -1,0 +1,31 @@
+<html>
+
+<h2>
+    <p>
+<!-- use <%....%> to read the dictionary objecct    -->
+   <b>The stdent scored marks are {{expvalues['scored']}} and Result is: {{expvalues['result']}} </b>
+   </p>
+<p>{{expvalues.items()}}</p> 
+
+<p>
+    <table border = 3>
+        <tr>
+        <td> Student</td>
+        <td>Marks</td>
+        <td>Result</td>
+     </tr>
+     <tr>
+    {% for marks,val in expvalues.items()    %}    
+        
+     <td>{{val}}</td> 
+    
+    {% endfor %}  
+   </tr>     
+    </table>
+</p>
+
+</h2>
+
+
+
+</html>

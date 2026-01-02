@@ -1,0 +1,32 @@
+
+<html>
+
+<h1> This page will take score from app.py method and display the score</h1>
+<p><b> {{exp}} </b></p>
+
+<body>
+    <p>
+        <table border=3>
+            <tr>
+                <td>Student Name</td>
+                <td> Score</td>
+                <td>Result</td>
+            </tr>             
+            <tr></tr>
+            {% for name,score in expvals.items() %}
+                {% if score is string %}
+                    <td>{{score}}</td>
+                {% elif score>=50 %}
+                   <td>{{score}}</td>
+                   <td>PASS</td>    
+                {% else %}
+                    <td>{{score}}</td>
+                   <td>FAIL</td>
+                {% endif %}
+            {% endfor %}    
+
+        </table>
+    </p>
+    
+</body>
+</html>

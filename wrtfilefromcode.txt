@@ -1,0 +1,4 @@
+crete the file
+write the file
+append from last
+insert the words
